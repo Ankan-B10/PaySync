@@ -1,6 +1,6 @@
 {
   "name": "paysync",
-   "version": "1.2.3",
+  "version": "1.2.3",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "module": "dist/index.mjs",
@@ -14,8 +14,8 @@
   "author": "Swarnendu Maity",
   "license": "ISC",
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch"
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch"
   },
   "devDependencies": {
     "@tsconfig/recommended": "^1.0.7",
@@ -33,5 +33,5 @@
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
     "access": "public"
-  }  
+  }
 }
